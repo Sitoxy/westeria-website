@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Discover the three playable factions of WESTERIA: Crows, Faceless Men and Merchants.">
+  <meta name="theme-color" content="#100e0e">
+  <title>Factions · WESTERIA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="top-rule"></div>
+  <header class="site-header">
+    <a class="brand brand-image notranslate" translate="no" href="index.html" aria-label="WESTERIA home"><img src="images/westeria-logo.webp" alt="WESTERIA"></a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="index.html" class="nav-link">Presentation</a>
+<a href="houses.html" class="nav-link">Houses & Kingdoms</a>
+<a href="factions.html" class="nav-link active">Factions</a>
+<a href="map.html" class="nav-link">World Map</a>
+<a href="guide.html" class="nav-link">Player Guide</a>
+      <a href="#join" class="nav-join">Join the realm <span>↗</span></a>
+      <div class="language-switcher" aria-label="Website language selector">
+        <span class="language-icon">◎</span>
+        <div class="gtranslate_wrapper"></div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="page-hero page-hero-factions">
+      <div class="page-hero-inner">
+        <div class="section-kicker">Three paths. Three destinies.</div>
+        <h1 class="display-heading">Choose your <em>allegiance.</em></h1>
+        <p>Not every story begins with a crown. Serve, trade or move unseen — the realm needs many kinds of power.</p>
+      </div>
+    </section>
+    <section class="section-wrap content-section">
+      <div class="faction-list">
+        <article class="faction-panel faction-crows">
+          <div class="faction-art"><span class="faction-sigil">✦</span><span class="faction-label">THE WATCH</span></div>
+          <div class="faction-info"><div class="section-kicker">01 / Beyond the Wall</div><h2 class="display-heading">The <em>Crows</em></h2><p>Guard the realm against the dangers beyond the Wall. Take on duties, complete contracts and stand watch over the frozen frontier.</p><ul><li>Daily and weekly contracts</li><li>Threats beyond the Wall</li><li>A dedicated rank within the faction</li></ul></div>
+        </article>
+        <article class="faction-panel faction-faceless">
+          <div class="faction-art"><span class="faction-sigil">◈</span><span class="faction-label">THE MANY-FACED PATH</span></div>
+          <div class="faction-info"><div class="section-kicker">02 / The unseen hand</div><h2 class="display-heading">The <em>Faceless Men</em></h2><p>Walk a secretive path built around offerings, dangerous work and contracts that can change the balance of power.</p><ul><li>Offerings and faction contracts</li><li>Assassination contracts</li><li>A life away from ordinary city leadership</li></ul></div>
+        </article>
+        <article class="faction-panel faction-merchants">
+          <div class="faction-art"><span class="faction-sigil">⚖</span><span class="faction-label">TRADE & PROSPERITY</span></div>
+          <div class="faction-info"><div class="section-kicker">03 / The wealth of the realm</div><h2 class="display-heading">The <em>Merchants</em></h2><p>Build wealth through trade, deliveries and resource gathering. Prosperity can be as influential as a sword.</p><ul><li>Weekly delivery contracts</li><li>Resource and loot objectives</li><li>Trade as a path through the realm</li></ul></div>
+        </article>
+      </div>
+      <p class="faction-note">Faction membership comes with specific gameplay restrictions. Read the Player Guide before choosing your path.</p>
+      <div class="centered-actions"><a class="button button-gold" href="guide.html">Read faction rules <span>→</span></a></div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer" id="join">
+    <div class="footer-top">
+      <div>
+        <a class="brand footer-brand brand-image notranslate" translate="no" href="index.html"><img src="images/westeria-logo.webp" alt="WESTERIA"></a>
+        <p class="footer-tagline">A world of houses. A story of your own.</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Presentation</a>
+        <a href="houses.html">Houses & Kingdoms</a>
+        <a href="factions.html">Factions</a>
+        <a href="map.html">World Map</a>
+        <a href="guide.html">Player Guide</a>
+      </div>
+      <div class="server-address">
+        <span class="eyebrow">Java Edition · Server address</span>
+        <button class="copy-address" data-copy="node3.northhost.fr:26400">node3.northhost.fr:26400 <span>Copy</span></button>
+        <small>Use the address above to connect.</small>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="current-year">2026</span> <span class="notranslate" translate="no">WESTERIA</span>. All rights reserved.</span>
+      <span>Inspired by the world of Westeros. Built in Minecraft.</span>
+    </div>
+  </footer>
+
+  <div class="toast" role="status" aria-live="polite"></div>
+  <script>
+    window.gtranslateSettings = {
+      "default_language": "en",
+      "languages": ["en", "fr", "es", "de", "it", "pt", "nl", "pl"],
+      "wrapper_selector": ".gtranslate_wrapper"
+    };
+  </script>
+  <script src="https://cdn.gtranslate.net/widgets/latest/dropdown.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
