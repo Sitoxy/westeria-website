@@ -1,92 +1,88 @@
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Explore the lands and territories of WESTERIA through the interactive world map.">
-  <meta name="theme-color" content="#100e0e">
-  <title>World Map · WESTERIA</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="Explore the lands and territories of WESTERIA through the interactive world map." name="description"/>
+<meta content="#100e0e" name="theme-color"/>
+<title>World Map · WESTERIA</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&amp;family=DM+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="css/style.css" rel="stylesheet"/>
 </head>
 <body>
-  <div class="top-rule"></div>
-  <header class="site-header">
-    <a class="brand brand-image notranslate" translate="no" href="index.html" aria-label="WESTERIA home"><img src="images/westeria-logo.webp" alt="WESTERIA"></a>
-    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">
-      <span></span><span></span><span></span>
-    </button>
-    <nav class="main-nav" aria-label="Main navigation">
-      <a href="index.html" class="nav-link">Presentation</a>
-<a href="houses.html" class="nav-link">Houses & Kingdoms</a>
-<a href="factions.html" class="nav-link">Factions</a>
-<a href="map.html" class="nav-link active">World Map</a>
-<a href="guide.html" class="nav-link">Player Guide</a>
-      <a href="#join" class="nav-join">Join the realm <span>↗</span></a>
-      <div class="language-switcher" aria-label="Website language selector">
-        <span class="language-icon">◎</span>
-        <div class="gtranslate_wrapper"></div>
-      </div>
-    </nav>
-  </header>
-
-  <main>
-
-    <section class="page-hero page-hero-map">
-      <div class="page-hero-inner">
-        <div class="section-kicker">Every road leads somewhere</div>
-        <h1 class="display-heading">The <em>World Map</em></h1>
-        <p>Discover the lands, cities and territories of WESTERIA. The map will become your guide to the realm.</p>
-      </div>
-    </section>
-    <section class="map-page-section">
-      <div class="section-wrap">
-        <div class="map-toolbar"><div><div class="section-kicker">Interactive cartography</div><h2 class="display-heading">Explore the <em>realm.</em></h2></div><span class="map-status"><i></i> BlueMap integration</span></div>
-        <div class="bluemap-frame">
-          <div class="map-placeholder-art"><span class="map-compass">✥</span><h3>THE LANDS OF WESTERIA</h3><p>Your interactive BlueMap will appear here.</p><code>BLUEMAP_URL_TO_BE_ADDED</code></div>
-        </div>
-        <p class="map-caption">The interactive map requires the public URL of your server's BlueMap installation. Once available, it can be embedded here without changing the rest of the website.</p>
-      </div>
-    </section>
-
-  </main>
-
-  <footer class="site-footer" id="join">
-    <div class="footer-top">
-      <div>
-        <a class="brand footer-brand brand-image notranslate" translate="no" href="index.html"><img src="images/westeria-logo.webp" alt="WESTERIA"></a>
-        <p class="footer-tagline">A world of houses. A story of your own.</p>
-      </div>
-      <div class="footer-links">
-        <a href="index.html">Presentation</a>
-        <a href="houses.html">Houses & Kingdoms</a>
-        <a href="factions.html">Factions</a>
-        <a href="map.html">World Map</a>
-        <a href="guide.html">Player Guide</a>
-      </div>
-      <div class="server-address">
-        <span class="eyebrow">Java Edition · Server address</span>
-        <button class="copy-address" data-copy="node3.northhost.fr:26400">node3.northhost.fr:26400 <span>Copy</span></button>
-        <small>Use the address above to connect.</small>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <span>© <span id="current-year">2026</span> <span class="notranslate" translate="no">WESTERIA</span>. All rights reserved.</span>
-      <span>Inspired by the world of Westeros. Built in Minecraft.</span>
-    </div>
-  </footer>
-
-  <div class="toast" role="status" aria-live="polite"></div>
-  <script>
+<div class="top-rule"></div>
+<header class="site-header">
+<a aria-label="WESTERIA home" class="brand brand-image notranslate" href="index.html" translate="no"><img alt="WESTERIA" src="images/westeria-logo.webp"/></a>
+<button aria-expanded="false" aria-label="Open navigation" class="menu-toggle">
+<span></span><span></span><span></span>
+</button>
+<nav aria-label="Main navigation" class="main-nav">
+<a class="nav-link" href="index.html">Presentation</a>
+<a class="nav-link" href="houses.html">Houses &amp; Kingdoms</a>
+<a class="nav-link" href="factions.html">Factions</a>
+<a class="nav-link active" href="map.html">World Map</a>
+<a class="nav-link" href="guide.html">Player Guide</a>
+<a class="nav-join" href="#join">Join the realm <span>↗</span></a>
+<div aria-label="Website language selector" class="language-switcher">
+<span class="language-icon">◎</span>
+<div class="gtranslate_wrapper"></div>
+</div>
+</nav>
+</header>
+<main>
+<section class="page-hero page-hero-map">
+<div class="page-hero-inner">
+<div class="section-kicker">Every road leads somewhere</div>
+<h1 class="display-heading">The <em>World Map</em></h1>
+<p>Discover the lands, cities and territories of <span class="notranslate" translate="no">WESTERIA</span>. The map will become your guide to the realm.</p>
+</div>
+</section>
+<section class="map-page-section">
+<div class="section-wrap">
+<div class="map-toolbar"><div><div class="section-kicker">Interactive cartography</div><h2 class="display-heading">Explore the <em>realm.</em></h2></div><span class="map-status"><i></i> BlueMap integration</span></div>
+<div class="bluemap-frame">
+<div class="map-placeholder-art"><span class="map-compass">✥</span><h3>THE LANDS OF <span class="notranslate" translate="no">WESTERIA</span></h3><p>Your interactive BlueMap will appear here.</p><code>BLUEMAP_URL_TO_BE_ADDED</code></div>
+</div>
+<p class="map-caption">The interactive map requires the public URL of your server's BlueMap installation. Once available, it can be embedded here without changing the rest of the website.</p>
+</div>
+</section>
+</main>
+<footer class="site-footer" id="join">
+<div class="footer-top">
+<div>
+<a class="brand footer-brand brand-image notranslate" href="index.html" translate="no"><img alt="WESTERIA" src="images/westeria-logo.webp"/></a>
+<p class="footer-tagline">A world of houses. A story of your own.</p>
+</div>
+<div class="footer-links">
+<a href="index.html">Presentation</a>
+<a href="houses.html">Houses &amp; Kingdoms</a>
+<a href="factions.html">Factions</a>
+<a href="map.html">World Map</a>
+<a href="guide.html">Player Guide</a>
+</div>
+<div class="server-address">
+<span class="eyebrow">Java Edition · Server address</span>
+<button class="copy-address" data-copy="node3.northhost.fr:26400">node3.northhost.fr:26400 <span>Copy</span></button>
+<small>Use the address above to connect.</small>
+</div>
+</div>
+<div class="footer-bottom">
+<span>© <span id="current-year">2026</span> <span class="notranslate" translate="no">WESTERIA</span>. All rights reserved.</span>
+<span>Inspired by the world of Westeros. Built in Minecraft.</span>
+</div>
+</footer>
+<div aria-live="polite" class="toast" role="status"></div>
+<script>
     window.gtranslateSettings = {
       "default_language": "en",
       "languages": ["en", "fr", "es", "de", "it", "pt", "nl", "pl"],
       "wrapper_selector": ".gtranslate_wrapper"
     };
   </script>
-  <script src="https://cdn.gtranslate.net/widgets/latest/dropdown.js" defer></script>
-  <script src="js/main.js" defer></script>
+<script defer="" src="https://cdn.gtranslate.net/widgets/latest/dropdown.js"></script>
+<script defer="" src="js/main.js"></script>
 </body>
 </html>

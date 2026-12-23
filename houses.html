@@ -1,97 +1,93 @@
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Learn how houses, cities and kingdoms work in WESTERIA.">
-  <meta name="theme-color" content="#100e0e">
-  <title>Houses & Kingdoms · WESTERIA</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="Learn how houses, cities and kingdoms work in WESTERIA." name="description"/>
+<meta content="#100e0e" name="theme-color"/>
+<title>Houses &amp; Kingdoms · WESTERIA</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&amp;family=DM+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="css/style.css" rel="stylesheet"/>
 </head>
 <body>
-  <div class="top-rule"></div>
-  <header class="site-header">
-    <a class="brand brand-image notranslate" translate="no" href="index.html" aria-label="WESTERIA home"><img src="images/westeria-logo.webp" alt="WESTERIA"></a>
-    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">
-      <span></span><span></span><span></span>
-    </button>
-    <nav class="main-nav" aria-label="Main navigation">
-      <a href="index.html" class="nav-link">Presentation</a>
-<a href="houses.html" class="nav-link active">Houses & Kingdoms</a>
-<a href="factions.html" class="nav-link">Factions</a>
-<a href="map.html" class="nav-link">World Map</a>
-<a href="guide.html" class="nav-link">Player Guide</a>
-      <a href="#join" class="nav-join">Join the realm <span>↗</span></a>
-      <div class="language-switcher" aria-label="Website language selector">
-        <span class="language-icon">◎</span>
-        <div class="gtranslate_wrapper"></div>
-      </div>
-    </nav>
-  </header>
-
-  <main>
-
-    <section class="page-hero page-hero-houses">
-      <div class="page-hero-inner">
-        <div class="section-kicker">The foundations of the realm</div>
-        <h1 class="display-heading">Houses <em>& Kingdoms</em></h1>
-        <p>Power is built, inherited and defended. Establish a home, gather people under your banner and shape the political map of WESTERIA.</p>
-      </div>
-    </section>
-    <section class="section-wrap content-section">
-      <div class="two-column">
-        <div><div class="section-kicker">01 / Build your legacy</div><h2 class="display-heading">A place to call <em>your own.</em></h2></div>
-        <div class="prose"><p>Players can create and develop cities, establish communities and expand their influence through the territorial system.</p><p>Every city is part of the wider political landscape. Its leadership, activity and allegiance help give the realm its shape.</p></div>
-      </div>
-      <div class="role-grid">
-        <article class="role-card"><span class="role-number">I</span><h3>Mayor</h3><p>Leads a city, oversees its development and represents its community.</p></article>
-        <article class="role-card"><span class="role-number">II</span><h3>Lord</h3><p>Founds and leads a kingdom, bringing cities and banners together under one authority.</p></article>
-        <article class="role-card"><span class="role-number">III</span><h3>Intendant</h3><p>Supports the administration of a kingdom and its treasury.</p></article>
-        <article class="role-card"><span class="role-number">IV</span><h3>Heir</h3><p>Stands next in line to carry a kingdom's legacy forward.</p></article>
-      </div>
-    </section>
-    <section class="dark-band"><div class="section-wrap dark-band-inner"><div><div class="section-kicker">02 / Territory & influence</div><h2 class="display-heading">Claim your place<br>in the <em>realm.</em></h2></div><div class="prose"><p>Territory is a resource to manage carefully. Build within your claims, coordinate with allies and make your city a lasting part of the world.</p><a class="text-link" href="guide.html">Learn the rules in the Player Guide <span>↗</span></a></div></div></section>
-    <section class="section-wrap content-section"><div class="section-heading centered"><div class="section-kicker">03 / The wider realm</div><h2 class="display-heading">Every banner has a <em>place.</em></h2><p class="section-description">Explore the map to discover the lands, settlements and territories that make up WESTERIA.</p><a class="button button-gold" href="map.html">Explore the world map <span>→</span></a></div></section>
-
-  </main>
-
-  <footer class="site-footer" id="join">
-    <div class="footer-top">
-      <div>
-        <a class="brand footer-brand brand-image notranslate" translate="no" href="index.html"><img src="images/westeria-logo.webp" alt="WESTERIA"></a>
-        <p class="footer-tagline">A world of houses. A story of your own.</p>
-      </div>
-      <div class="footer-links">
-        <a href="index.html">Presentation</a>
-        <a href="houses.html">Houses & Kingdoms</a>
-        <a href="factions.html">Factions</a>
-        <a href="map.html">World Map</a>
-        <a href="guide.html">Player Guide</a>
-      </div>
-      <div class="server-address">
-        <span class="eyebrow">Java Edition · Server address</span>
-        <button class="copy-address" data-copy="node3.northhost.fr:26400">node3.northhost.fr:26400 <span>Copy</span></button>
-        <small>Use the address above to connect.</small>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <span>© <span id="current-year">2026</span> <span class="notranslate" translate="no">WESTERIA</span>. All rights reserved.</span>
-      <span>Inspired by the world of Westeros. Built in Minecraft.</span>
-    </div>
-  </footer>
-
-  <div class="toast" role="status" aria-live="polite"></div>
-  <script>
+<div class="top-rule"></div>
+<header class="site-header">
+<a aria-label="WESTERIA home" class="brand brand-image notranslate" href="index.html" translate="no"><img alt="WESTERIA" src="images/westeria-logo.webp"/></a>
+<button aria-expanded="false" aria-label="Open navigation" class="menu-toggle">
+<span></span><span></span><span></span>
+</button>
+<nav aria-label="Main navigation" class="main-nav">
+<a class="nav-link" href="index.html">Presentation</a>
+<a class="nav-link active" href="houses.html">Houses &amp; Kingdoms</a>
+<a class="nav-link" href="factions.html">Factions</a>
+<a class="nav-link" href="map.html">World Map</a>
+<a class="nav-link" href="guide.html">Player Guide</a>
+<a class="nav-join" href="#join">Join the realm <span>↗</span></a>
+<div aria-label="Website language selector" class="language-switcher">
+<span class="language-icon">◎</span>
+<div class="gtranslate_wrapper"></div>
+</div>
+</nav>
+</header>
+<main>
+<section class="page-hero page-hero-houses">
+<div class="page-hero-inner">
+<div class="section-kicker">The foundations of the realm</div>
+<h1 class="display-heading">Houses <em>&amp; Kingdoms</em></h1>
+<p>Power is built, inherited and defended. Establish a home, gather people under your banner and shape the political map of <span class="notranslate" translate="no">WESTERIA</span>.</p>
+</div>
+</section>
+<section class="section-wrap content-section">
+<div class="two-column">
+<div><div class="section-kicker">01 / Build your legacy</div><h2 class="display-heading">A place to call <em>your own.</em></h2></div>
+<div class="prose"><p>Players can create and develop cities, establish communities and expand their influence through the territorial system.</p><p>Every city is part of the wider political landscape. Its leadership, activity and allegiance help give the realm its shape.</p></div>
+</div>
+<div class="role-grid">
+<article class="role-card"><span class="role-number">I</span><h3>Mayor</h3><p>Leads a city, oversees its development and represents its community.</p></article>
+<article class="role-card"><span class="role-number">II</span><h3>Lord</h3><p>Founds and leads a kingdom, bringing cities and banners together under one authority.</p></article>
+<article class="role-card"><span class="role-number">III</span><h3>Intendant</h3><p>Supports the administration of a kingdom and its treasury.</p></article>
+<article class="role-card"><span class="role-number">IV</span><h3>Heir</h3><p>Stands next in line to carry a kingdom's legacy forward.</p></article>
+</div>
+</section>
+<section class="dark-band"><div class="section-wrap dark-band-inner"><div><div class="section-kicker">02 / Territory &amp; influence</div><h2 class="display-heading">Claim your place<br/>in the <em>realm.</em></h2></div><div class="prose"><p>Territory is a resource to manage carefully. Build within your claims, coordinate with allies and make your city a lasting part of the world.</p><a class="text-link" href="guide.html">Learn the rules in the Player Guide <span>↗</span></a></div></div></section>
+<section class="section-wrap content-section"><div class="section-heading centered"><div class="section-kicker">03 / The wider realm</div><h2 class="display-heading">Every banner has a <em>place.</em></h2><p class="section-description">Explore the map to discover the lands, settlements and territories that make up <span class="notranslate" translate="no">WESTERIA</span>.</p><a class="button button-gold" href="map.html">Explore the world map <span>→</span></a></div></section>
+</main>
+<footer class="site-footer" id="join">
+<div class="footer-top">
+<div>
+<a class="brand footer-brand brand-image notranslate" href="index.html" translate="no"><img alt="WESTERIA" src="images/westeria-logo.webp"/></a>
+<p class="footer-tagline">A world of houses. A story of your own.</p>
+</div>
+<div class="footer-links">
+<a href="index.html">Presentation</a>
+<a href="houses.html">Houses &amp; Kingdoms</a>
+<a href="factions.html">Factions</a>
+<a href="map.html">World Map</a>
+<a href="guide.html">Player Guide</a>
+</div>
+<div class="server-address">
+<span class="eyebrow">Java Edition · Server address</span>
+<button class="copy-address" data-copy="node3.northhost.fr:26400">node3.northhost.fr:26400 <span>Copy</span></button>
+<small>Use the address above to connect.</small>
+</div>
+</div>
+<div class="footer-bottom">
+<span>© <span id="current-year">2026</span> <span class="notranslate" translate="no">WESTERIA</span>. All rights reserved.</span>
+<span>Inspired by the world of Westeros. Built in Minecraft.</span>
+</div>
+</footer>
+<div aria-live="polite" class="toast" role="status"></div>
+<script>
     window.gtranslateSettings = {
       "default_language": "en",
       "languages": ["en", "fr", "es", "de", "it", "pt", "nl", "pl"],
       "wrapper_selector": ".gtranslate_wrapper"
     };
   </script>
-  <script src="https://cdn.gtranslate.net/widgets/latest/dropdown.js" defer></script>
-  <script src="js/main.js" defer></script>
+<script defer="" src="https://cdn.gtranslate.net/widgets/latest/dropdown.js"></script>
+<script defer="" src="js/main.js"></script>
 </body>
 </html>
