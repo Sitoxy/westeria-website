@@ -48,10 +48,12 @@ document.addEventListener("DOMContentLoaded", () => {
   if (animatedPages.includes(pageName)) {
     const revealTargets = [
       ...document.querySelectorAll(
-        ".intro-grid, .signature-card, .world-preview-image, " +
-        ".world-preview-content, .join-banner .section-heading, " +
-        ".role-card, .dark-band-inner, .faction-panel, " +
-        ".content-section > .two-column, .content-section > .section-heading"
+        ".page-hero-inner, .intro-grid, .signature-card, " +
+        ".world-preview-image, .world-preview-content, " +
+        ".join-banner .section-heading, .role-card, " +
+        ".dark-band-inner, .faction-panel, .faction-note, " +
+        ".centered-actions, .content-section > .two-column, " +
+        ".content-section > .section-heading"
       )
     ];
 
@@ -63,8 +65,10 @@ document.addEventListener("DOMContentLoaded", () => {
           element.classList.add(`scroll-reveal-delay-${cardIndex + 1}`);
         }
       }
-      if (element.matches(".faction-panel")) {
-        element.classList.add(`scroll-reveal-delay-${(index % 3) + 1}`);
+      if (element.matches(".faction-panel, .role-card")) {
+        const siblings = [...element.parentElement.children];
+        const itemIndex = siblings.indexOf(element);
+        element.classList.add(`scroll-reveal-delay-${(itemIndex % 3) + 1}`);
       }
     });
 

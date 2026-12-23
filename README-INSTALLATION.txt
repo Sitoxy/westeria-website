@@ -88,3 +88,11 @@ IMPORTANT: Upload the CONTENTS of the `westeria-website` folder to the same GitH
 - Aucune animation ajoutée à World Map ou Player Guide.
 - Respect de la préférence système « réduire les animations ».
 - Cache CSS/JS actualisé en version `v=6`.
+
+
+## V7 — Nettoyage des repères et animations
+- Suppression des préfixes éditoriaux « 01 / », « 02 / », « 03 / » des titres de section.
+- Animations d'apparition au défilement étendues aux contenus de Houses & Kingdoms et Factions.
+- Apparition légèrement décalée des cartes de rôles et des panneaux de factions.
+- World Map et Player Guide restent sans animation.
+- Cache CSS/JS actualisé en version `v=7`.
