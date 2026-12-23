@@ -79,3 +79,12 @@ IMPORTANT: Upload the CONTENTS of the `westeria-website` folder to the same GitH
 - Shifted the palette toward warmer obsidian, richer burgundy, brighter antique gold and ivory.
 - Preserved the V4 artwork placement, page structure and image sizing.
 - Stylesheet cache version updated to `v=5`.
+
+
+## V6 — Typographie, superposition et animations
+- Titres uniformisés : texte principal en gras, mots en emphase en gras italique.
+- Correction de l'ordre des calques : les dégradés des bannières restent derrière les textes.
+- Ajout de révélations discrètes au défilement sur Présentation, Houses & Kingdoms et Factions.
+- Aucune animation ajoutée à World Map ou Player Guide.
+- Respect de la préférence système « réduire les animations ».
+- Cache CSS/JS actualisé en version `v=6`.

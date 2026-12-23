@@ -401,3 +401,100 @@ html body .faction-info .display-heading {
   color: #f0cc7d;
   font-weight: 600 !important;
 }
+
+
+/* ==========================================================
+   WESTERIA V6 — TYPOGRAPHY, LAYERING & SUBTLE PAGE MOTION
+   ========================================================== */
+
+/* Consistent heading treatment: bold roman + bold italic emphasis. */
+html body .display-heading {
+  font-weight: 700 !important;
+  line-height: 1.42 !important;
+  overflow: visible !important;
+  padding-block: .04em .08em;
+}
+html body .display-heading em,
+html body .page-hero .display-heading em {
+  font-weight: 700 !important;
+  font-style: italic !important;
+  color: var(--gold-light);
+}
+html body .page-hero .display-heading {
+  line-height: 1.38 !important;
+  padding-block: .06em .12em;
+}
+html body .faction-info .display-heading {
+  line-height: 1.42 !important;
+  padding-block: .04em .12em;
+}
+
+/* Keep overlay gradients behind every heading and paragraph.
+   This fixes text being visually covered at the color-band transitions. */
+html body .page-hero {
+  isolation: isolate;
+}
+html body .page-hero::before {
+  z-index: 0 !important;
+  pointer-events: none;
+}
+html body .page-hero-inner {
+  position: relative;
+  z-index: 2 !important;
+  overflow: visible;
+}
+html body .dark-band {
+  position: relative;
+  isolation: isolate;
+}
+html body .dark-band-inner {
+  position: relative;
+  z-index: 1;
+}
+html body .intro-grid,
+html body .section-heading,
+html body .signature-grid,
+html body .faction-panel,
+html body .content-section > *,
+html body .content-section .two-column {
+  position: relative;
+  z-index: 1;
+}
+html body .faction-info {
+  position: relative;
+  z-index: 2;
+  overflow: visible;
+}
+html body .faction-info .display-heading,
+html body .faction-info p,
+html body .faction-info ul {
+  position: relative;
+  z-index: 2;
+}
+
+/* Scroll reveals are enabled only by main.js on presentation pages. */
+html body .scroll-reveal {
+  opacity: 0;
+  transform: translateY(18px);
+  transition:
+    opacity .65s ease,
+    transform .65s cubic-bezier(.2,.7,.2,1);
+  will-change: opacity, transform;
+}
+html body .scroll-reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+html body .scroll-reveal-delay-1 { transition-delay: .08s; }
+html body .scroll-reveal-delay-2 { transition-delay: .16s; }
+html body .scroll-reveal-delay-3 { transition-delay: .24s; }
+
+@media (prefers-reduced-motion: reduce) {
+  html body .scroll-reveal,
+  html body .scroll-reveal.is-visible {
+    opacity: 1;
+    transform: none;
+    transition: none;
+    will-change: auto;
+  }
+}

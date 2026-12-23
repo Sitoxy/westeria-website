@@ -38,4 +38,50 @@ document.addEventListener("DOMContentLoaded", () => {
       }
     });
   });
+
+
+  // Gentle scroll reveals on presentation pages only.
+  // The interactive map and player guide intentionally remain static.
+  const pageName = window.location.pathname.split("/").pop() || "index.html";
+  const animatedPages = ["", "index.html", "houses.html", "factions.html"];
+
+  if (animatedPages.includes(pageName)) {
+    const revealTargets = [
+      ...document.querySelectorAll(
+        ".intro-grid, .signature-card, .world-preview-image, " +
+        ".world-preview-content, .join-banner .section-heading, " +
+        ".role-card, .dark-band-inner, .faction-panel, " +
+        ".content-section > .two-column, .content-section > .section-heading"
+      )
+    ];
+
+    revealTargets.forEach((element, index) => {
+      element.classList.add("scroll-reveal");
+      if (element.matches(".signature-card")) {
+        const cardIndex = [...element.parentElement.children].indexOf(element);
+        if (cardIndex >= 0 && cardIndex <= 2) {
+          element.classList.add(`scroll-reveal-delay-${cardIndex + 1}`);
+        }
+      }
+      if (element.matches(".faction-panel")) {
+        element.classList.add(`scroll-reveal-delay-${(index % 3) + 1}`);
+      }
+    });
+
+    if ("IntersectionObserver" in window) {
+      const revealObserver = new IntersectionObserver((entries, observer) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-visible");
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12, rootMargin: "0px 0px -35px 0px" });
+
+      revealTargets.forEach(element => revealObserver.observe(element));
+    } else {
+      revealTargets.forEach(element => element.classList.add("is-visible"));
+    }
+  }
+
 });
