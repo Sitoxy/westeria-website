@@ -57,3 +57,17 @@ The supplied Minecraft-style artwork is installed in `images/`:
 The existing five-page navigation and page content have been retained. Shared CSS has been updated to a warmer gold, burgundy, ivory and obsidian palette. Images use `cover` for landscape banners and `contain` for faction crests to prevent distortion.
 
 All visible occurrences of the WESTERIA brand in page content are marked as non-translatable for the GTranslate widget.
+
+
+## V4 correction
+This package explicitly forces the supplied artwork on every requested page:
+- Homepage hero: `home-hero.webp`
+- Homepage lower-left image: `home-world-preview.webp`
+- Houses & Kingdoms hero: `houses-kingdoms-banner.webp`
+- Factions hero: `factions-banner.webp`
+- World Map hero: `world-map-banner.webp`
+- Player Guide hero: `player-guide-banner.webp`
+
+The faction crests use `object-fit: contain` with controlled maximum dimensions so their complete artwork remains visible. HTML references `style.css?v=4` to invalidate the previous cached stylesheet.
+
+IMPORTANT: Upload the CONTENTS of the `westeria-website` folder to the same GitHub Pages/Cloudflare Pages publish root as the current `index.html`. Do not upload the enclosing `westeria-website` folder as a nested directory.

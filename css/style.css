@@ -177,3 +177,97 @@ button{font:inherit}
   .faction-art{min-height:245px;border-right:0;border-bottom:1px solid var(--line)}
   .faction-emblem{height:205px;width:min(62%,205px)}
 }
+
+
+/* ==========================================================
+   WESTERIA V4 — EXPLICIT IMAGE REPLACEMENTS
+   All supplied artwork is assigned here with high specificity.
+   ========================================================== */
+
+/* Homepage — full-width main background */
+html body .hero.hero-home {
+  background-image:
+    linear-gradient(180deg, rgba(16,12,10,.12) 0%, rgba(16,12,10,.18) 48%, #171310 100%),
+    url("../images/home-hero.webp") !important;
+  background-repeat: no-repeat, no-repeat !important;
+  background-position: center center !important;
+  background-size: cover !important;
+}
+
+/* Homepage — lower-left forest/world image */
+html body .world-preview .world-preview-image {
+  background-image:
+    linear-gradient(90deg, rgba(23,19,16,.04), rgba(23,16,15,.20)),
+    url("../images/home-world-preview.webp") !important;
+  background-position: center center !important;
+  background-size: cover !important;
+  background-repeat: no-repeat !important;
+}
+
+/* All four interior page banners */
+html body .page-hero.page-hero-houses {
+  background-image: url("../images/houses-kingdoms-banner.webp") !important;
+  background-position: center 48% !important;
+  background-size: cover !important;
+}
+html body .page-hero.page-hero-factions {
+  background-image: url("../images/factions-banner.webp") !important;
+  background-position: center 48% !important;
+  background-size: cover !important;
+}
+html body .page-hero.page-hero-map {
+  background-image: url("../images/world-map-banner.webp") !important;
+  background-position: center 48% !important;
+  background-size: cover !important;
+}
+html body .page-hero.page-hero-guide {
+  background-image: url("../images/player-guide-banner.webp") !important;
+  background-position: center 48% !important;
+  background-size: cover !important;
+}
+
+/* Richer overlays while keeping the actual Minecraft artwork visible */
+html body .page-hero::before {
+  background:
+    linear-gradient(90deg, rgba(20,14,12,.88) 0%, rgba(20,14,12,.62) 48%, rgba(20,14,12,.18) 100%),
+    linear-gradient(0deg, rgba(20,14,12,.30), transparent 58%) !important;
+}
+
+/* Faction crests — preserve full image, avoid the narrow/zoomed crop */
+html body .faction-panel .faction-art {
+  min-width: 0;
+  min-height: 310px;
+  padding: 22px 18px;
+  box-sizing: border-box;
+  background: radial-gradient(circle at center, #493127 0%, #211815 72%) !important;
+}
+html body .faction-panel .faction-emblem {
+  display: block !important;
+  width: min(100%, 190px) !important;
+  height: 205px !important;
+  max-width: 190px !important;
+  max-height: 205px !important;
+  object-fit: contain !important;
+  object-position: center center !important;
+  flex: 0 1 auto !important;
+  margin: 0 auto !important;
+  filter: drop-shadow(0 8px 18px rgba(0,0,0,.55));
+}
+html body .faction-panel .faction-label {
+  margin-top: 10px !important;
+  text-align: center;
+}
+
+/* On narrow screens the emblem column becomes a compact, centered panel */
+@media (max-width: 800px) {
+  html body .faction-panel .faction-art {
+    min-height: 235px;
+    padding: 15px;
+  }
+  html body .faction-panel .faction-emblem {
+    width: min(100%, 165px) !important;
+    height: 175px !important;
+    max-width: 165px !important;
+    max-height: 175px !important;
+  }
+}
