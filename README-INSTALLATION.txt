@@ -71,3 +71,11 @@ This package explicitly forces the supplied artwork on every requested page:
 The faction crests use `object-fit: contain` with controlled maximum dimensions so their complete artwork remains visible. HTML references `style.css?v=4` to invalidate the previous cached stylesheet.
 
 IMPORTANT: Upload the CONTENTS of the `westeria-website` folder to the same GitHub Pages/Cloudflare Pages publish root as the current `index.html`. Do not upload the enclosing `westeria-website` folder as a nested directory.
+
+
+## V5 — Typography and color refinement
+- Increased heading/navigation font weight for a stronger medieval/royal identity.
+- Improved paragraph contrast and readability.
+- Shifted the palette toward warmer obsidian, richer burgundy, brighter antique gold and ivory.
+- Preserved the V4 artwork placement, page structure and image sizing.
+- Stylesheet cache version updated to `v=5`.

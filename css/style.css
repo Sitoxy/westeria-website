@@ -271,3 +271,133 @@ html body .faction-panel .faction-label {
     max-height: 175px !important;
   }
 }
+
+
+/* ==========================================================
+   WESTERIA V5 — STRONGER TYPOGRAPHY & RICHER ROYAL PALETTE
+   ========================================================== */
+
+:root {
+  --bg: #17100e;
+  --surface: #241815;
+  --surface2: #33211d;
+  --gold: #d3a34d;
+  --gold-light: #f0cc7d;
+  --cream: #f4e7cf;
+  --muted: #c4b39a;
+  --red: #8d3038;
+}
+
+/* Headings should feel carved, royal and readable — not hairline-thin. */
+html body {
+  color: var(--cream);
+}
+html body h1,
+html body h2,
+html body h3,
+html body .display-heading,
+html body .section-title,
+html body .brand-name,
+html body .nav-link,
+html body .button,
+html body .btn,
+html body .faction-label {
+  font-weight: 600 !important;
+  text-shadow: 0 1px 0 rgba(0,0,0,.25);
+}
+html body .display-heading,
+html body h1,
+html body h2 {
+  -webkit-text-stroke: .25px currentColor;
+  letter-spacing: .015em;
+}
+html body p,
+html body li,
+html body .section-description,
+html body .hero-subtitle,
+html body .page-hero p,
+html body .feature-card p {
+  color: #d0c1a8;
+  font-weight: 400;
+  line-height: 1.8;
+}
+
+/* Warmer, more saturated obsidian / burgundy / antique gold palette. */
+html body {
+  background-color: #17100e;
+}
+html body .site-header {
+  background: rgba(25, 16, 14, .97);
+  border-bottom-color: rgba(211,163,77,.28);
+}
+html body .section-wrap,
+html body .world-preview,
+html body .content-section {
+  background-color: #211613;
+}
+html body .feature-card,
+html body .role-card,
+html body .faction-panel,
+html body .signature-card {
+  background: linear-gradient(145deg, #2b1d19, #211613);
+  border-color: rgba(211,163,77,.24);
+}
+html body .button,
+html body .btn,
+html body .button-primary {
+  border-color: #d3a34d;
+}
+html body .button:hover,
+html body .btn:hover,
+html body .button-primary:hover {
+  background: #8d3038;
+  border-color: #f0cc7d;
+  color: #fff0d4;
+}
+html body .eyebrow,
+html body .section-kicker,
+html body .hero-bottom-label,
+html body .faction-label {
+  color: #e0b766;
+}
+html body .divider,
+html body .section-divider {
+  background-color: #d3a34d;
+}
+
+/* Strengthen text contrast over images and add a subtle burgundy warmth. */
+html body .hero-home {
+  background-color: #17100e;
+}
+html body .hero-home::before {
+  background: radial-gradient(ellipse at 50% 40%, rgba(35,18,14,.02) 0%, rgba(18,10,9,.30) 78%);
+}
+html body .page-hero::before {
+  background:
+    linear-gradient(90deg, rgba(22,12,10,.80) 0%, rgba(22,12,10,.48) 52%, rgba(22,12,10,.10) 100%),
+    linear-gradient(0deg, rgba(22,12,10,.24), transparent 58%) !important;
+}
+html body .join-banner {
+  background: linear-gradient(120deg, #61252c 0%, #2b1716 55%, #17100e 100%);
+  border-top-color: rgba(240,204,125,.35);
+}
+html body .site-footer {
+  background: #130d0c;
+  border-top-color: rgba(211,163,77,.22);
+}
+
+/* Navigation and small interface labels need a little more visual weight. */
+html body .main-nav,
+html body .nav-link {
+  font-weight: 600 !important;
+}
+html body .nav-link.active,
+html body .nav-link:hover {
+  color: #f0cc7d;
+}
+html body .feature-card h3,
+html body .role-card h3,
+html body .faction-info .display-heading {
+  color: #f0cc7d;
+  font-weight: 600 !important;
+}
