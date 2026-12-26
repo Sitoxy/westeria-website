@@ -10,7 +10,7 @@
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&amp;family=DM+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
-<link href="css/style.css?v=7" rel="stylesheet"/>
+<link href="css/style.css?v=8" rel="stylesheet"/>
 </head>
 <body>
 <div class="top-rule"></div>
@@ -37,16 +37,22 @@
 <div class="page-hero-inner">
 <div class="section-kicker">Every road leads somewhere</div>
 <h1 class="display-heading">The <em>World Map</em></h1>
-<p>Discover the lands, cities and territories of <span class="notranslate" translate="no">WESTERIA</span>. The map will become your guide to the realm.</p>
+<p>Discover the lands, cities and territories of <span class="notranslate" translate="no">WESTERIA</span>. Explore the lands, cities and territories of the realm in real time.</p>
 </div>
 </section>
 <section class="map-page-section">
 <div class="section-wrap">
 <div class="map-toolbar"><div><div class="section-kicker">Interactive cartography</div><h2 class="display-heading">Explore the <em>realm.</em></h2></div><span class="map-status"><i></i> BlueMap integration</span></div>
 <div class="bluemap-frame">
-<div class="map-placeholder-art"><span class="map-compass">✥</span><h3>THE LANDS OF <span class="notranslate" translate="no">WESTERIA</span></h3><p>Your interactive BlueMap will appear here.</p><code>BLUEMAP_URL_TO_BE_ADDED</code></div>
+<iframe
+  src="https://map.westeria.live/"
+  title="WESTERIA interactive world map"
+  loading="lazy"
+  allowfullscreen
+  referrerpolicy="strict-origin-when-cross-origin">
+</iframe>
 </div>
-<p class="map-caption">The interactive map requires the public URL of your server's BlueMap installation. Once available, it can be embedded here without changing the rest of the website.</p>
+<p class="map-caption">Explore WESTERIA in real time. Select towns and markers on the map to discover their territories and information.</p>
 </div>
 </section>
 </main>
@@ -83,6 +89,6 @@
     };
   </script>
 <script defer="" src="https://cdn.gtranslate.net/widgets/latest/dropdown.js"></script>
-<script defer="" src="js/main.js?v=7"></script>
+<script defer="" src="js/main.js?v=8"></script>
 </body>
 </html>

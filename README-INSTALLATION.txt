@@ -96,3 +96,7 @@ IMPORTANT: Upload the CONTENTS of the `westeria-website` folder to the same GitH
 - Apparition légèrement décalée des cartes de rôles et des panneaux de factions.
 - World Map et Player Guide restent sans animation.
 - Cache CSS/JS actualisé en version `v=7`.
+
+
+WORLD MAP (v8)
+The World Map page embeds the public BlueMap endpoint at https://map.westeria.live/ inside the existing responsive map frame. The map is served through the Cloudflare Worker westeria-bluemap-proxy. Do not replace this iframe URL unless the public map endpoint changes.
